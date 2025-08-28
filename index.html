@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ghorer Bazar — Demo Clone</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+     <link rel="icon" type="image/png" href="./Images/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap">
+      <div class="hotline">
+        আমাদের যে কোন পণ্য অর্ডার করতে কল বা WhatsApp করুন: <strong>+8801321208940</strong>  |  হট লাইন: <strong>09642-922922</strong>
+      </div>
+      <div class="top-actions">
+        <button class="account-btn"><img src="./Images/user.png" alt="" style="width: 20px;" height="20px" ></button>
+        <div class="cart">
+          <button id="cartBtn" aria-label="Cart">🛒 <span id="cartCount">0</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="navbar">
+    <div class="wrap nav-inner">
+      <div class="logo">
+        <img src="./Images/logo.jpg" alt="Ghorer Bazar logo">
+      </div>
+      <nav class="nav-cats" id="navCats">
+        <a href="#">OFFER ZONE</a>
+        <a href="#">Best Seller</a>
+        <a href="#">Mustard Oil</a>
+        <a href="#">Ghee (ঘি)</a>
+        <a href="#">Dates (খেজুর)</a>
+        <a href="#">Honey</a>
+        <a href="#">Masala</a>
+        <a href="#">Nuts & Seeds</a>
+        <a href="#">Tea/Coffee</a>
+        <a href="#">Organic Zone</a>
+      </nav>
+
+      <div class="nav-controls">
+        <input id="siteSearch" class="search" placeholder="Search our store…" aria-label="search">
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <small class="eyebrow">শুধু খাঁটি ও পরিচ্ছন্ন পণ্য</small>
+        <h1>ঘরের বাজার থেকে সরাসরি — বিশুদ্ধ ও শুদ্ধ</h1>
+        <p>কৃষকের কাছ থেকে সংগ্রহ করা পণ্যের আস্থার নাম — টেস্ট ও কোয়ালিটি দুইই নিশ্চিত।</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#products">আরও দেখুন</a>
+          <a class="btn ghost" href="#collection">কলেকশন</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="products" class="products wrap">
+      <h2 class="section-title">ALL PRODUCT</h2>
+      <div class="filters">
+        <div class="left">
+          <span class="total-count" id="totalCount">0 items</span>
+        </div>
+        <div class="right">
+          <label for="sort">Sort:</label>
+          <select id="sort">
+            <option value="default">Featured</option>
+            <option value="price-low">Price: Low → High</option>
+            <option value="price-high">Price: High → Low</option>
+          </select>
+        </div>
+      </div>
+      <div id="productGrid" class="product-grid" aria-live="polite">
+      </div>
+    </section>
+
+    <section id="collection" class="collection wrap">
+      <h2 class="section-title">COLLECTION</h2>
+      <div class="collection-grid">
+        <div class="collection-item">Organic Oil</div>
+        <div class="collection-item">HONEY</div>
+        <div class="collection-item">Ghee (ঘি)</div>
+        <div class="collection-item">Dates (খেজুর)</div>
+        <div class="collection-item">Tea / Snacks</div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid"></div>
+    <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>Ghorer Bazar: Your Trusted Source for Safe & Organic Food</h3>
+      <p>Ghorer Bazar is a leading e-commerce platform committed to delivering safe, healthy, and organic food products across Bangladesh. Renowned for its dedication to quality, Ghorer Bazar offers a diverse range of health-focused items, including premium mustard oil, pure ghee, organic honey, dates, chia seeds, and an assortment of nuts. Each product is carefully sourced and crafted to ensure maximum health benefits, meeting the highest standards of purity and freshness.
+With a focus on convenience, Ghorer Bazar operates primarily online, bringing the goodness of nature straight to your doorstep. Whether you're seeking to elevate your wellness journey or simply enjoy natural, wholesome foods, Ghorer Bazar is your go-to destination for authentic, trustworthy products.
+      </p>
+    </div>
+    <div class="footer-col">
+      <h3>COMPANY</h3>
+      <ul>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">রিটার্ন পলিসি</a></li>
+        <li><a href="#">রিফান্ড পলিসি</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>QUICK HELP</h3>
+      <ul>
+        <li><a href="#">গ্রাহক সেবা</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>CDBID ID : 437361334</h3>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Ghorer Bazar. All Rights Reserved.</p>
+  </div>
+</footer>
+  <div id="toast" class="toast" aria-hidden="true"></div>
+</body>
+</html>
